@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neha &amp; Siddhanth — Wedding Invitation</title>
+<meta name="description" content="You are invited to the wedding of Neha &amp; Siddhanth. Open your invitation.">
+<!-- Link previews (WhatsApp) don't run JS: edit these two lines by hand if names change -->
+<meta property="og:title" content="Neha &amp; Siddhanth — Wedding Invitation">
+<meta property="og:description" content="You are invited to the wedding of Neha &amp; Siddhanth.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3F0812">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233F0812'/%3E%3Cpath d='M32 14c8 8 9 18 0 28c-9-10-8-20 0-28z' fill='%23C29A52'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Marcellus&family=Great+Vibes&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-locked">
+
+<!-- Ornament sprite: #mandala is filled by js/main.js -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mandala" viewBox="-112 -112 224 224"><g id="mandala-g" fill="none" stroke="currentColor" stroke-width=".6"></g></symbol>
+    <symbol id="divider" viewBox="0 0 240 24">
+      <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><path d="M14 12H98M142 12H226"/><path d="M120 20c-9 0-15-4-17-9 8 0 14 3 17 9zM120 20c9 0 15-4 17-9-8 0-14 3-17 9z"/></g>
+      <g fill="currentColor"><path d="M120 3c5 5 6 11 0 17c-6-6-5-12 0-17z"/><circle cx="104" cy="12" r="1.6"/><circle cx="136" cy="12" r="1.6"/><circle cx="92" cy="12" r="1.2"/><circle cx="148" cy="12" r="1.2"/><path d="M4 12l4-4 4 4-4 4zM228 12l4-4 4 4-4 4z"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="expired" class="dark expired" hidden>
+  <div class="wrap"><p class="kicker">With gratitude</p>
+    <h1 class="script big" id="exp-names"></h1>
+    <p data-bind="expiredMessage"></p></div>
+</div>
+
+<div id="invite">
+<!-- ============ 1. opening ============ -->
+<section id="opening" class="opening dark" aria-label="Invitation envelope">
+  <div class="mandala bg-m" aria-hidden="true"><svg><use href="#mandala"/></svg></div>
+  <div class="mandala bg-m bg-m2" aria-hidden="true"><svg><use href="#mandala"/></svg></div>
+  <p class="kicker">Wedding Invitation</p>
+  <div class="envelope" id="envelope">
+    <div class="env-back"></div>
+    <div class="env-card">
+      <span class="mono script" data-monogram></span>
+      <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
+      <p class="invited">YOU ARE INVITED</p>
+    </div>
+    <div class="env-pocket"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,0 50,55 100,0" fill="none" stroke="#C29A52" stroke-width="5" stroke-linejoin="miter" vector-effect="non-scaling-stroke"/></svg></div>
+    <div class="env-flap"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 100,0 50,100" fill="none" stroke="#C29A52" stroke-width="5" stroke-linejoin="miter" vector-effect="non-scaling-stroke"/></svg></div>
+    <button class="seal" id="seal" aria-label="Open the invitation">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="wx" cx="36%" cy="30%" r="80%"><stop offset="0" stop-color="#F6E3A4"/><stop offset=".45" stop-color="#D2A94F"/><stop offset="1" stop-color="#8A6224"/></radialGradient>
+          <linearGradient id="wi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8F6A2B"/><stop offset="1" stop-color="#F0D58C"/></linearGradient>
+          <filter id="wr" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+          <filter id="wb"><feGaussianBlur stdDeviation="2.5"/></filter>
+        </defs>
+        <g filter="url(#wr)" fill="url(#wx)"><circle cx="50" cy="50" r="39"/><circle cx="17" cy="58" r="8"/><circle cx="84" cy="40" r="7"/><circle cx="66" cy="88" r="7"/></g>
+        <circle cx="50" cy="50" r="34" fill="none" stroke="#5a3d10" stroke-opacity=".5" stroke-width="2"/>
+        <circle cx="50" cy="50" r="34" fill="none" stroke="#FFF1BF" stroke-opacity=".55" stroke-width="1" transform="translate(.8 .9)"/>
+        <circle cx="50" cy="50" r="29" fill="url(#wi)" opacity=".5"/>
+        <ellipse cx="38" cy="30" rx="17" ry="8" fill="#fff" opacity=".45" filter="url(#wb)" transform="rotate(-25 38 30)"/>
+      </svg>
+      <span class="script" data-monogram></span></button>
+  </div>
+  <p class="hint"><span><span data-bind="bride.name"></span> &amp; <span data-bind="groom.name"></span></span><br><em>Tap the seal to open</em></p>
+</section>
+
+<main>
+<!-- ============ 2. welcome ============ -->
+<section id="welcome" class="scene welcome" aria-label="Welcome">
+  <div class="page-frame" aria-hidden="true"></div>
+  <div class="mandala m1" data-parallax="12" data-rot="40"><svg aria-hidden="true"><use href="#mandala"/></svg></div>
+  <div class="mandala m2" data-parallax="-12" data-rot="-40"><svg aria-hidden="true"><use href="#mandala"/></svg></div>
+  <div class="frame wrap">
+    <p class="w-bless deva" data-bind="blessing"></p>
+    <svg class="divider w-div" aria-hidden="true"><use href="#divider"/></svg>
+    <p class="kicker w-intro" data-bind="intro"></p>
+    <h1 class="names" aria-label="Couple names">
+      <span class="nm" data-split="bride.name"></span>
+      <span class="amp script" aria-hidden="true">&amp;</span>
+      <span class="nm" data-split="groom.name"></span>
+    </h1>
+    <p class="w-line lead" data-bind="invitationLine"></p>
+    <div class="w-parents parents">
+      <p data-bind="bride.parents"></p><p data-bind="groom.parents"></p>
+    </div>
+    <p class="w-cue cue" aria-hidden="true">Scroll ⌄</p>
+  </div>
+</section>
+
+<!-- ============ 3. details ============ -->
+<section id="details" class="scene" aria-label="Save the date">
+  <div class="wrap">
+    <p class="kicker" data-reveal>The Auspicious Day</p>
+    <h2 class="script title" data-reveal>Save the Date</h2>
+    <svg class="divider" data-reveal aria-hidden="true"><use href="#divider"/></svg>
+
+    <svg class="mandap" data-reveal viewBox="0 0 320 230" role="img" aria-label="Illustration of a decorated wedding mandap with garlands, a kalash, a sacred fire and two diyas">
+      <defs><linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E2711D"/><stop offset=".6" stop-color="#F6B93B"/><stop offset="1" stop-color="#FFF1B8"/></linearGradient></defs>
+      <path d="M58 46L160 14L262 46Z" fill="#3F0812" stroke="#C29A52" stroke-width="2"/>
+      <path id="scal" d="M38 46H282V66q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0q-15 18-30.5 0Z" fill="#6E0F1F" stroke="#C29A52" stroke-width="2"/>
+      <g fill="#C29A52"><rect x="44" y="70" width="7" height="130" rx="2"/><rect x="269" y="70" width="7" height="130" rx="2"/><rect x="104" y="80" width="5" height="120"/><rect x="211" y="80" width="5" height="120"/></g>
+      <g fill="none" stroke="#E8A317" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 7" class="garland"><path d="M51 76Q80 132 107 84"/><path d="M109 84Q160 140 211 84"/><path d="M213 84Q240 132 269 76"/></g>
+      <ellipse cx="160" cy="10" rx="7" ry="6" fill="#C29A52"/><path d="M158 4q2-6 4 0" stroke="#C29A52" fill="none" stroke-width="2"/>
+      <rect x="30" y="200" width="260" height="10" rx="2" fill="#9C7432"/>
+      <rect x="138" y="184" width="44" height="16" fill="#6E0F1F" stroke="#C29A52"/>
+      <path class="flame" d="M160 142c15 14 15 30 0 42c-15-12-15-28 0-42z" fill="url(#fl)"/>
+      <g id="diya1"><path d="M84 198q12 0 24-0q-2 -9 -12 -9q-10 0 -12 9z" fill="#B8893F"/><path class="flame sm" d="M96 188c5 4 5 8 0 11c-5-3-5-7 0-11z" fill="url(#fl)"/></g>
+      <g transform="translate(120 0)"><path d="M84 198q12 0 24 0q-2-9-12-9q-10 0-12 9z" fill="#B8893F"/><path class="flame sm" d="M96 188c5 4 5 8 0 11c-5-3-5-7 0-11z" fill="url(#fl)"/></g>
+    </svg>
+
+    <div class="gate" id="gate" data-reveal>
+      <article class="gate-card" aria-label="Wedding date and venue">
+        <svg class="crest" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18l2-10 5 4 2-7 2 7 5-4 2 10z" fill="currentColor"/></svg>
+        <p class="kicker">Shubh Muhurat</p>
+        <p class="month" id="d-month"></p>
+        <div class="datebar"><span id="d-wk"></span><b id="d-day"></b><span id="d-year"></span></div>
+        <p class="time" id="d-time" hidden></p>
+        <svg class="divider" aria-hidden="true"><use href="#divider"/></svg>
+        <h3 class="venue" data-bind="wedding.venue"></h3>
+        <p class="addr" data-bind="wedding.address"></p>
+        <a class="btn" data-map target="_blank" rel="noopener">Get Directions</a>
+      </article>
+      <button class="door door-l" data-gate aria-expanded="false" aria-label="Toggle invitation card"><span class="face front"></span><span class="face back"></span></button>
+      <button class="door door-r" data-gate aria-expanded="false" aria-label="Toggle invitation card"><span class="face front"></span><span class="face back"></span></button>
+      <button class="gate-seal" data-gate aria-expanded="false" aria-label="Unfold the date card">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18l2-10 5 4 2-7 2 7 5-4 2 10z" fill="currentColor"/></svg></button>
+      <span class="gate-hint">Tap the seal to unfold</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. countdown ============ -->
+<section id="countdown" class="scene dark" aria-label="Countdown">
+  <div class="mandala cd-m"><svg aria-hidden="true"><use href="#mandala"/></svg></div>
+  <div class="wrap">
+    <p class="kicker" data-reveal>Until we say “I do”</p>
+    <h2 class="script title" data-reveal>Counting Down to Forever</h2>
+    <div class="cd" id="cd" role="timer" aria-live="off" data-reveal>
+      <div><b id="cd-d">00</b><span>Days</span></div><div><b id="cd-h">00</b><span>Hours</span></div>
+      <div><b id="cd-m">00</b><span>Minutes</span></div><div><b id="cd-s">00</b><span>Seconds</span></div>
+    </div>
+    <p class="script done" id="cd-done" hidden>The celebrations have begun!</p>
+  </div>
+</section>
+
+<!-- ============ 5. events ============ -->
+<section id="events" class="scene" aria-label="Festivities">
+  <div class="wrap">
+    <p class="kicker" data-reveal>The Festivities</p>
+    <h2 class="script title" data-reveal>Join the Celebrations</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+<template id="ev-tpl">
+  <li class="ev" data-reveal>
+    <span class="ev-ic"><i data-ic></i></span>
+    <div class="ev-body"><h3 class="ev-name"></h3><p class="ev-when"></p><p class="ev-venue"></p><p class="ev-addr"></p><p class="ev-note"></p>
+    <a class="ev-dir" target="_blank" rel="noopener">Directions ↗</a></div>
+  </li>
+</template>
+
+<!-- ============ 6. closing ============ -->
+<section id="closing" class="scene dark" aria-label="Closing">
+  <div class="wrap">
+    <svg class="divider" data-reveal aria-hidden="true"><use href="#divider"/></svg>
+    <h2 class="script title" data-reveal data-bind="closing.title"></h2>
+    <p class="msg" data-reveal data-bind="closing.message"></p>
+    <p class="small" data-reveal data-bind="closing.reception"></p>
+    <p class="script sign" data-reveal data-bind="closing.signoff"></p>
+    
+    <div class="btns" data-reveal>
+      <a class="btn" id="rsvp" target="_blank" rel="noopener">RSVP</a>
+      <a class="btn ghost" id="wa-share" target="_blank" rel="noopener">Share on WhatsApp</a>
+      <a class="btn ghost" data-map target="_blank" rel="noopener">Navigate to Venue</a>
+      <button class="btn ghost" id="share" type="button">Share Invitation</button>
+    </div>
+    <p class="small" data-reveal data-bind="rsvp.deadline"></p>
+    <div id="phones" data-reveal><p class="small">For any queries, call</p><p id="phone-list"></p></div>
+    <p class="tag" data-reveal data-bind="hashtag"></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><span data-bind="bride.name"></span> &amp; <span data-bind="groom.name"></span>
+<small class="credit">Developed by Rohan Pradhan</small>
+</footer>
+<button id="music" class="music" aria-pressed="false" aria-label="Toggle background music" hidden>
+  <svg class="ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 9.5a1 1 0 0 1 1-1H7.5L14 4.5v15L7.5 15.5H5.5a1 1 0 0 1-1-1z"/><path d="M17 9.5a3.5 3.5 0 0 1 .9 2.5M3 3l18 18"/></svg>
+  <svg class="ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M4.5 9.5a1 1 0 0 1 1-1H7.5L14 4.5v15L7.5 15.5H5.5a1 1 0 0 1-1-1z"/><path d="M17 9.2a4 4 0 0 1 0 5.6M19.3 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button>
+<audio id="bgm" loop preload="none"></audio>
+<canvas id="petals" aria-hidden="true"></canvas>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<script src="config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
